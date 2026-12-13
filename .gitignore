@@ -11,3 +11,10 @@ __pycache__/
 
 # Ignore database files
 *.db
+# Local environments, runtime files and caches
+dashboard/dashboard_venv/
+*venv/
+airflow/logs/
+*.pid
+.cache
+*.sqlite3
